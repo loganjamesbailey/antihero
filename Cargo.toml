@@ -1,0 +1,22 @@
+[package]
+name = "keel"
+version = "0.2.0"
+edition = "2021"
+rust-version = "1.85"
+publish = false
+description = "KEEL clothing storefront"
+readme = "README.md"
+
+[dependencies]
+axum = "0.8"
+base64 = "0.22"
+getrandom = "0.2.15"
+hmac = "0.12"
+serde_urlencoded = "0.7"
+sha2 = "0.10"
+tokio = { version = "1", features = ["macros", "net", "rt-multi-thread"] }
+zeroize = "1"
+
+[dev-dependencies]
+http-body-util = "0.1"
+tower = { version = "0.5", features = ["util"] }
